@@ -1,0 +1,421 @@
+/* Mobile-first: базовые правила рассчитаны на телефон.
+   Брейкпоинты: 768px (tablet), 1024px (desktop), 1280px (wide). */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  color: #23272e;
+  background: #ffffff;
+}
+
+h1, h2, h3 {
+  line-height: 1.25;
+  margin: 0 0 10px;
+}
+
+p {
+  margin: 0 0 12px;
+}
+
+a {
+  color: #14557f;
+}
+
+/* ---------- кнопки: transition на базовом правиле ---------- */
+
+.btn {
+  display: inline-block;
+  padding: 11px 20px;
+  background: #14557f;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.btn:hover,
+.btn:focus {
+  background: #0d3d5d;
+  transform: translateY(-1px);
+}
+
+.btn-ghost {
+  background: #eef2f6;
+  color: #14557f;
+}
+
+.btn-ghost:hover,
+.btn-ghost:focus {
+  background: #dde5ec;
+}
+
+.btn-small {
+  padding: 8px 14px;
+  font-size: 0.9rem;
+}
+
+/* ---------- шапка: flexbox ---------- */
+
+.site-header {
+  border-bottom: 1px solid #e4e8ed;
+  background: #ffffff;
+}
+
+.header-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 1.15rem;
+  text-decoration: none;
+  color: #23272e;
+}
+
+/* навигация на телефоне: вертикальный столбец */
+.main-nav {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  width: 100%;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: #3c4450;
+  padding: 4px 0;
+  transition: color 0.2s ease;
+}
+
+.main-nav a:hover,
+.main-nav a:focus {
+  color: #14557f;
+}
+
+.main-nav .btn {
+  color: #ffffff;
+}
+
+/* ---------- hero: grid ---------- */
+
+.hero {
+  background: #f5f7fa;
+  border-bottom: 1px solid #e4e8ed;
+}
+
+.hero-grid {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 40px 16px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.78rem;
+  color: #6b7480;
+  margin-bottom: 6px;
+}
+
+.hero h1 {
+  font-size: 1.75rem;
+}
+
+.lead {
+  font-size: 1.02rem;
+  color: #4a525c;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.hero-aside {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.stat-box {
+  background: #ffffff;
+  border: 1px solid #e4e8ed;
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.stat-box strong {
+  font-size: 1.5rem;
+  color: #14557f;
+}
+
+.stat-box span {
+  font-size: 0.9rem;
+  color: #6b7480;
+}
+
+/* ---------- секции ---------- */
+
+.section {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 40px 16px;
+}
+
+.section-alt {
+  max-width: none;
+  background: #f5f7fa;
+  border-top: 1px solid #e4e8ed;
+  border-bottom: 1px solid #e4e8ed;
+}
+
+.section-alt h2,
+.section-alt .steps {
+  max-width: 1108px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section h2 {
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+}
+
+/* сетка карточек: 1 колонка на телефоне */
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.card {
+  border: 1px solid #e4e8ed;
+  border-radius: 8px;
+  padding: 20px;
+  background: #ffffff;
+  transition: box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 14px rgba(20, 40, 70, 0.09);
+  border-color: #c9d5e0;
+}
+
+.card h3 {
+  font-size: 1.05rem;
+}
+
+.card p {
+  color: #4a525c;
+  font-size: 0.95rem;
+  margin-bottom: 0;
+}
+
+.price {
+  font-weight: 700;
+  color: #14557f;
+}
+
+/* процесс: нумерованный список в сетке */
+.steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  counter-reset: step;
+}
+
+.steps li {
+  counter-increment: step;
+  background: #ffffff;
+  border: 1px solid #e4e8ed;
+  border-radius: 8px;
+  padding: 18px;
+}
+
+.steps li::before {
+  content: counter(step);
+  display: inline-block;
+  width: 26px;
+  height: 26px;
+  line-height: 26px;
+  text-align: center;
+  background: #14557f;
+  color: #ffffff;
+  border-radius: 50%;
+  font-size: 0.85rem;
+  margin-bottom: 8px;
+}
+
+.steps h3 {
+  font-size: 1rem;
+}
+
+.steps p {
+  font-size: 0.93rem;
+  color: #4a525c;
+  margin-bottom: 0;
+}
+
+/* блок призыва */
+.cta {
+  text-align: center;
+}
+
+.cta p {
+  color: #4a525c;
+}
+
+/* ---------- футер: grid, колонки с планшета ---------- */
+
+.site-footer {
+  background: #23272e;
+  color: #c6ccd4;
+  padding: 32px 16px 20px;
+}
+
+.footer-grid {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+}
+
+.site-footer h3 {
+  font-size: 0.95rem;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.site-footer p {
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+}
+
+.site-footer a {
+  display: block;
+  color: #9fb6cc;
+  text-decoration: none;
+  font-size: 0.9rem;
+  padding: 3px 0;
+  transition: color 0.2s ease;
+}
+
+.site-footer a:hover,
+.site-footer a:focus {
+  color: #ffffff;
+}
+
+.footer-note {
+  max-width: 1140px;
+  margin: 26px auto 0;
+  padding-top: 14px;
+  border-top: 1px solid #3a414b;
+  font-size: 0.82rem;
+  color: #8b939e;
+}
+
+/* ================= tablet ================= */
+
+@media (min-width: 768px) {
+  .header-inner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  /* навигация переходит в ряд */
+  .main-nav {
+    flex-direction: row;
+    align-items: center;
+    width: auto;
+    gap: 22px;
+  }
+
+  .main-nav a {
+    padding: 4px 0;
+  }
+
+  .hero h1 {
+    font-size: 2.3rem;
+  }
+
+  .hero-aside {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 32px;
+  }
+}
+
+/* ================= desktop ================= */
+
+@media (min-width: 1024px) {
+  .hero-grid {
+    grid-template-columns: 1.5fr 1fr;
+    align-items: center;
+    padding: 64px 16px;
+  }
+
+  .hero h1 {
+    font-size: 2.7rem;
+  }
+
+  .hero-aside {
+    grid-template-columns: 1fr;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .steps {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .section {
+    padding: 56px 16px;
+  }
+}
+
+/* ================= wide ================= */
+
+@media (min-width: 1280px) {
+  .hero h1 {
+    font-size: 3rem;
+  }
+}

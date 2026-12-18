@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Northline Studio - Responsive Landing</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top">Northline</a>
+
+      <!-- nav: flex column on mobile, row from tablet up -->
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#process">Process</a>
+        <a href="#plans">Plans</a>
+        <a class="btn btn-small" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- hero: grid, one column on mobile -->
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Small team, steady delivery</p>
+          <h1>We build websites that hold up in real use</h1>
+          <p class="lead">
+            Northline is a four-person studio. We take on landing pages, small
+            web apps and the boring maintenance work that keeps them running.
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="#contact">Start a project</a>
+            <a class="btn btn-ghost" href="#features">See what we do</a>
+          </div>
+        </div>
+
+        <div class="hero-aside">
+          <div class="stat-box">
+            <strong>40+</strong>
+            <span>projects shipped since 2019</span>
+          </div>
+          <div class="stat-box">
+            <strong>2 weeks</strong>
+            <span>typical time to a first version</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- cards: grid, one column on mobile, two on tablet, three on desktop -->
+    <section class="section" id="features">
+      <h2>What we do</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Landing pages</h3>
+          <p>
+            A single page with clear copy, fast loading and a form that actually
+            sends the message somewhere.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Small web apps</h3>
+          <p>
+            Dashboards, internal tools, catalogues. Plain HTML, CSS and JS unless
+            the task really calls for a framework.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Upkeep</h3>
+          <p>
+            Updates, small fixes, hosting checks. Most clients stay with us after
+            the first build for exactly this.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="process">
+      <h2>How it goes</h2>
+      <ol class="steps">
+        <li>
+          <h3>Short call</h3>
+          <p>Thirty minutes to understand the goal and the constraints.</p>
+        </li>
+        <li>
+          <h3>Sketch</h3>
+          <p>A wireframe and a fixed price before any code is written.</p>
+        </li>
+        <li>
+          <h3>Build</h3>
+          <p>Weekly demos on a test link so nothing is a surprise.</p>
+        </li>
+        <li>
+          <h3>Handover</h3>
+          <p>Files, access and a short guide on how to change things yourself.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section" id="plans">
+      <h2>Plans</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Single page</h3>
+          <p class="price">from $600</p>
+          <p>One page, responsive, form included. Ready in about two weeks.</p>
+        </article>
+        <article class="card">
+          <h3>Business site</h3>
+          <p class="price">from $1400</p>
+          <p>Up to eight pages, a small CMS for news, basic SEO setup.</p>
+        </article>
+        <article class="card">
+          <h3>Monthly support</h3>
+          <p class="price">from $90 / month</p>
+          <p>Four hours of changes, hosting monitoring and backups.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section cta" id="contact">
+      <h2>Tell us what you need</h2>
+      <p>Write a few lines about the project and we reply within one working day.</p>
+      <a class="btn" href="mailto:hello@northline.example">hello@northline.example</a>
+    </section>
+  </main>
+
+  <!-- footer: stacked on mobile, columns from tablet up -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h3>Northline Studio</h3>
+        <p>Web design and development for small businesses.</p>
+      </div>
+      <div>
+        <h3>Pages</h3>
+        <a href="#features">Features</a>
+        <a href="#process">Process</a>
+        <a href="#plans">Plans</a>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <a href="mailto:hello@northline.example">hello@northline.example</a>
+        <p>+1 555 0134</p>
+      </div>
+    </div>
+    <p class="footer-note">Yuhta, group CS-1-26. Week 4 lab.</p>
+  </footer>
+
+</body>
+</html>
